@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 240 10% 96%;
+    --foreground: 210 15% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 15% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 15% 20%;
+
+    --primary: 220 70% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 25% 92%;
+    --secondary-foreground: 210 15% 25%;
+
+    --muted: 210 25% 95%;
+    --muted-foreground: 210 10% 50%;
+
+    --accent: 270 60% 70%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 20% 90%;
+    --input: 210 20% 95%;
+    --ring: 220 70% 50%;
+
+    --radius: 0.75rem;
+
+    /* Dashboard specific colors - matching medical interface exactly */
+    --chart-primary: 218 92% 60%;      /* Deep Blue - Axolot */
+    --chart-secondary: 250 50% 70%;    /* Light Purple - Position */
+    --chart-tertiary: 320 25% 75%;     /* Very Light Purple - Microlyte */
+    --chart-quaternary: 158 65% 50%;   /* Teal Green - Cobra/Amino Tech */
+    --chart-quinary: 220 10% 75%;      /* Light Gray - Imbed */
+
+    --metric-bg: 0 0% 100%;
+    --metric-border: 210 15% 92%;
+    --metric-circle: 158 65% 50%;       /* Teal circle color */
+    --metric-shadow: 210 20% 50% / 0.05;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 25% 8%;
+    --foreground: 210 20% 95%;
+
+    --card: 210 20% 12%;
+    --card-foreground: 210 20% 95%;
+
+    --popover: 210 20% 12%;
+    --popover-foreground: 210 20% 95%;
+
+    --primary: 220 70% 60%;
+    --primary-foreground: 210 25% 8%;
+
+    --secondary: 210 20% 15%;
+    --secondary-foreground: 210 20% 85%;
+
+    --muted: 210 20% 15%;
+    --muted-foreground: 210 15% 65%;
+
+    --accent: 270 60% 65%;
+    --accent-foreground: 210 25% 8%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 210 20% 95%;
+
+    --border: 210 20% 18%;
+    --input: 210 20% 15%;
+    --ring: 220 70% 60%;
+
+    /* Dashboard specific colors - dark mode */
+    --chart-primary: 214 84% 66%;
+    --chart-secondary: 251 64% 81%;
+    --chart-tertiary: 316 31% 81%;
+    --chart-quaternary: 158 58% 58%;
+    --chart-quinary: 220 13% 79%;
+
+    --metric-bg: 210 20% 12%;
+    --metric-border: 210 20% 20%;
+    --metric-circle: 158 58% 58%;
+    --metric-shadow: 0 0% 0% / 0.3;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
